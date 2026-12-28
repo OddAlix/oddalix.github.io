@@ -3,14 +3,13 @@
    "how to change link color." */
 
 body {
-  background-image: url("Pattern.png");
-  background-repeat: repeat;
-  color: #80FF80;
+  color: #403126;
+  background-color: #B2896B
   font-family: Verdana;
   a:link {
-    color: #80FF80;
+    color: #403126;
   }
   a:visited {
-    color: #80FF80;
+    color: #403126;
   }
 }
